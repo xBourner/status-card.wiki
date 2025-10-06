@@ -1,1 +1,3 @@
-Here you can find everything about the customization
+# Customization
+
+## Appearance
