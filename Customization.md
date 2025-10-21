@@ -86,6 +86,8 @@ The filters that are included are:
 Some of these work with wildcards (*). You can enter a * before and/or after the string to get all matching entities.
 Comparisons such as <, <=, > and => also work. For example, entering <10 in the state filter will return all entities with a state below 10.
 
+Please be sure to not use the same name as a domain that is already included in your status card. Double entries in content will make HA crash.
+
 # Content
 
 <img src="https://raw.githubusercontent.com/xbourner/status-card/main/.github/img/content.png" alt="Status Card Header" width="50%">
